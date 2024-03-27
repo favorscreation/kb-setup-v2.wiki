@@ -37,7 +37,7 @@
 1. WRITEボタンを押し、書き込みます。
 1. DISCONNECTボタンを押し、接続を解除すると設定が反映されます。
 
-<img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/docs/images/UI.jpg" width="500px">  
+<img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/docs/images/UI.jpg" width="700px">  
 
 > ①接続メニュー  
 > * ”接続”を押すとデバイスと接続することができます。
