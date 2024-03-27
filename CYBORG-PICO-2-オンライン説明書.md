@@ -1,1 +1,1 @@
-Welcome to the kb-setup-v2 wiki!
+## 初めに
