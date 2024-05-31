@@ -61,6 +61,7 @@
 > * 左下の表はJIS配列とUS配列の対応表です。
 
 ## ノブの回転方向の設定方法について
+ノブの回転方向を設定できます。
 [ノブの回転方向の設定](https://github.com/favorscreation/kb-setup-v2/wiki/Encoder-Direction-of-rotation)
 
 ## オフライン設定ツール
