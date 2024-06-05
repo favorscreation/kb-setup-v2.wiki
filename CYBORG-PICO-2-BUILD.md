@@ -11,7 +11,7 @@
 - ハンダゴテ
 - ハンダ
 - ペンチ
-- プラスドライバー（00番）
+- プラスドライバー（0番）
 
 ### 1. キットの内容確認
 <img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6309.jpg" width="70%" />  
