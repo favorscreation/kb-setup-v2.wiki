@@ -16,6 +16,7 @@
 ### 1. キットの内容確認
 <img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6313.jpeg" width="70%" />  
 
+足りない場合は販売ページからお問い合わせください。
 > - メイン基板（はんだ付け済み） *1
 > - エンクロージャ（ケース）*1
 > - ボトムプレート（底蓋）*1
