@@ -43,7 +43,7 @@ LEDテープのテープを剥がし、5V同士、DOUT↔Din同士、GND同士�
 
 ### 4. スイッチの取り付け
 通常ならスイッチの取り付けが最後となりそうですが、位置決めと作業のしやすさから先に取り付けます。  
-メイン基板をケースにはめ込み、スイッチをソケットへ差し込みます。  
+OLEDディスプレイの保護フィルムを剥がし、メイン基板をケースにはめ込み、スイッチをソケットへ差し込みます。  
 この際にスイッチのピンが折れないように注意してください。  
 <img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6286.jpg" width="50%" />  
 <img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6287.jpg" width="50%" />  
@@ -94,4 +94,15 @@ LEDテープのテープを剥がし、5V同士、DOUT↔Din同士、GND同士�
 
 デバイスの使い方はこちらを御覧ください。
 [CYBORG PICO 2 Manual](https://github.com/favorscreation/kb-setup-v2/wiki/CYBORG-PICO-2-Manual)
+
+
+---
+
+### デバイスが動作しない場合
+次のことを確認してください。
+- ハンダはしっかり付けられていますか？
+- スイッチのピンは折れていませんか？
+- USBケーブルはしっかり挿入されていますか？
+- 別のUSBケーブルは試してみましたか？
+- USBポートは変えてみましたか？
 
