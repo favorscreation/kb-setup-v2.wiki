@@ -14,7 +14,7 @@
 - プラスドライバー（0番）
 
 ### 1. キットの内容確認
-<img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6313.jpg" width="70%" />  
+<img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6313.jpeg" width="70%" />  
 
 > - メイン基板（はんだ付け済み） *1
 > - エンクロージャ（ケース）*1
@@ -86,6 +86,9 @@ LEDテープのテープを剥がし、5V同士、DOUT↔Din同士、GND同士�
 
 > ネジ止めし、ゴム足を取り付けます。
 
+### 7. ボトムプレートの取り付け
 
+<img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6296.jpeg" width="50%" />  
+キーキャップとノブを取り付けて完成です。お疲れ様でした。
 
 
