@@ -10,4 +10,15 @@
 - プラスドライバー（00番）
 
 ### 1. キットの内容確認
- <img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6309.jpg" width="50%" />
+ <img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6309.jpg" width="70%" />  
+
+> - メイン基板 *1
+> - エンクロージャ（ケース）*1
+> - ボトムプレート（底蓋）*1
+> - キースイッチソケット*1
+> - LEDテープ*1
+> - ゴム足*4
+> - ロータリーエンコーダ*１
+> - スペーサー*4
+> - M2ネジ*4
+> - キースイッチ（種類は在庫により変わります）
