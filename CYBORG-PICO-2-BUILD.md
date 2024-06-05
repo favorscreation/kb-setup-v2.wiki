@@ -92,4 +92,6 @@ LEDテープのテープを剥がし、5V同士、DOUT↔Din同士、GND同士�
 
 キーキャップとノブを取り付けて完成です。お疲れ様でした。
 
+デバイスの使い方はこちらを御覧ください。
+[CYBORG PICO 2 Manual](https://github.com/favorscreation/kb-setup-v2/wiki/CYBORG-PICO-2-Manual)
 
