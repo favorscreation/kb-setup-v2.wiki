@@ -41,3 +41,29 @@ LEDテープのテープを剥がし、5V同士、DOUT↔Din同士、GND同士�
 はんだ付けのコツはソケットの端子と基板をハンダゴテで2秒暖め隙間にハンダを流し込むようにすることです。
 
 ### 4. スイッチの取り付け
+通常ならスイッチの取り付けが最後となりそうですが、位置決めと作業のしやすさから先に取り付けます。  
+メイン基板を画像のようにケースにはめ込み、スイッチをソケットへ差し込みます。  
+この際にスイッチのピンが折れないように注意してください。  
+<img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6286.jpg" width="50%" />  
+<img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6287.jpg" width="50%" />  
+
+### 5. ロータリーエンコーダの取り付け
+ロータリーエンコーダを取り付ける前に曲げ加工が必要になります。  
+ピンが邪魔になりボトムプレートが取り付けられないためです。  
+また、特殊な実装のためピンを反対方向へ曲げる必要があります。（基板に直接実装せず配線する場合は不要です。）
+
+<img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6288.jpg" width="50%" />  
+
+> 通常はピンは下に向いています。
+
+<img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6289.jpg" width="50%" />  
+
+> ピンをペンチで水平方向に曲げます。
+
+<img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6290.jpg" width="50%" />  
+
+> 5つの細いピンをペンチで上向きに折り曲げます。
+
+
+
+
