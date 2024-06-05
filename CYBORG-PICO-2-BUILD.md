@@ -14,7 +14,7 @@
 - プラスドライバー（0番）
 
 ### 1. キットの内容確認
-<img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6309.jpg" width="70%" />  
+<img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6311.jpg" width="70%" />  
 
 > - メイン基板（はんだ付け済み） *1
 > - エンクロージャ（ケース）*1
@@ -23,9 +23,10 @@
 > - LEDテープ*1
 > - ゴム足*4
 > - ロータリーエンコーダ*１
+> - ノブ*1
 > - スペーサー*4
 > - M2ネジ*4
-> - キースイッチ（種類は在庫により変わります）
+> - キースイッチ*6（種類は在庫により変わります）
 
 ### 2. LEDテープのはんだ付け
 <img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6232.jpg" width="50%" />
@@ -62,7 +63,8 @@ LEDテープのテープを剥がし、5V同士、DOUT↔Din同士、GND同士�
 
 <img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6290.jpg" width="50%" />  
 
-> 5つの細いピンをペンチで上向きに折り曲げます。  
+> 5つの細いピンをペンチで上向きに折り曲げます。折り曲げを繰り返すとピンが取れてしまいますので気をつけてください。  
+> ピンが取れてしまった場合は残ったピンの断面に配線してください。  
 
 <img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6291.jpg" width="50%" />  
 <img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6292.jpg" width="50%" />  
@@ -79,6 +81,10 @@ LEDテープのテープを剥がし、5V同士、DOUT↔Din同士、GND同士�
 <img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6294.jpg" width="50%" />  
 
 > スペーサーを穴に合わせます。
+
+<img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6312.jpg" width="50%" />  
+
+> ネジ止めし、ゴム足を取り付けます。
 
 
 
