@@ -89,6 +89,7 @@ LEDテープのテープを剥がし、5V同士、DOUT↔Din同士、GND同士�
 ### 7. ボトムプレートの取り付け
 
 <img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6296.jpeg" width="50%" />  
+
 キーキャップとノブを取り付けて完成です。お疲れ様でした。
 
 
