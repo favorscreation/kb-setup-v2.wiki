@@ -42,7 +42,7 @@ LEDテープのテープを剥がし、5V同士、DOUT↔Din同士、GND同士�
 
 ### 4. スイッチの取り付け
 通常ならスイッチの取り付けが最後となりそうですが、位置決めと作業のしやすさから先に取り付けます。  
-メイン基板を画像のようにケースにはめ込み、スイッチをソケットへ差し込みます。  
+メイン基板をケースにはめ込み、スイッチをソケットへ差し込みます。  
 この際にスイッチのピンが折れないように注意してください。  
 <img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6286.jpg" width="50%" />  
 <img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6287.jpg" width="50%" />  
@@ -69,12 +69,17 @@ LEDテープのテープを剥がし、5V同士、DOUT↔Din同士、GND同士�
 
 > ロータリーエンコーダの端子が基板の穴に入るように調整し、付属のワッシャーとナットで取り付けます。  
 > 強度は低下しますが端子と接していれば穴に入っている必要はありません。  
-> ロータリーエンコーダの上面に突起がある場合はケース側の凹みに合わせてください。
+> ロータリーエンコーダの上面に固定突起がある場合はケース側の凹みに合わせてください。
 
 <img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6293.jpg" width="50%" />  
 
 > はんだ付けします。
 
-### 6. 
+### 6. ボトムプレートの取り付け
+<img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6294.jpg" width="50%" />  
+
+> スペーサーを穴に合わせます。
+
+
 
 
