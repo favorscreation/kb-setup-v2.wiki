@@ -62,8 +62,12 @@ LEDテープのテープを剥がし、5V同士、DOUT↔Din同士、GND同士�
 
 <img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6290.jpg" width="50%" />  
 
-> 5つの細いピンをペンチで上向きに折り曲げます。
+> 5つの細いピンをペンチで上向きに折り曲げます。  
 
+<img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6291.jpg" width="50%" />  
+<img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6292.jpg" width="50%" />  
 
+> ロータリーエンコーダの端子が基板の穴に入るように調整し、付属のワッシャーとナットで取り付けます。  
+> 強度は低下しますが端子と接していれば穴に入っている必要はありません。
 
 
