@@ -87,7 +87,7 @@ OLEDディスプレイの保護フィルムを剥がし、メイン基板をケ�
 
 > ネジ止めし、ゴム足を取り付けます。
 
-### 7. ボトムプレートの取り付け
+### 7. 仕上げ
 
 <img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6296.jpeg" width="50%" />  
 
