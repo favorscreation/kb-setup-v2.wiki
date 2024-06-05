@@ -14,7 +14,7 @@
 - プラスドライバー（0番）
 
 ### 1. キットの内容確認
-<img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6311.jpg" width="70%" />  
+<img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6313.jpg" width="70%" />  
 
 > - メイン基板（はんだ付け済み） *1
 > - エンクロージャ（ケース）*1
