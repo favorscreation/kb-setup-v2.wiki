@@ -13,7 +13,7 @@
 - プラスドライバー（00番）
 
 ### 1. キットの内容確認
- <img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6309.jpg" width="70%" />  
+<img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6309.jpg" width="70%" />  
 
 > - メイン基板（はんだ付け済み） *1
 > - エンクロージャ（ケース）*1
@@ -27,5 +27,10 @@
 > - キースイッチ（種類は在庫により変わります）
 
 ### 2. LEDテープのはんだ付け
- <img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6232.jpg" width="70%" />  
- <img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6232.jpg" width="70%" />  
+<img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6232.jpg" width="50%" />
+<img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6233.jpg" width="50%" />  
+
+LEDテープのテープを剥がし、5V同士、DOUT↔Din同士、GND同士が重なるように貼り付けます。テープには向きがありますので間違わないように注意してください。  
+テープと基板の接点をハンダゴテで温め、ハンダを多めに盛り導通させてください。 
+
+###
