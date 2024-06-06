@@ -12,6 +12,7 @@
 - ハンダ
 - ペンチ
 - プラスドライバー（0番）
+- ピンセット（必要に応じて）
 - 配線材（必要に応じて）
 
 ### 1. キットの内容確認
@@ -72,7 +73,7 @@ OLEDディスプレイの保護フィルムを剥がし、メイン基板をケ�
 <img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6291.jpg" width="50%" />  
 <img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6292.jpg" width="50%" />  
 
-> ロータリーエンコーダの端子が基板の穴に入るように調整し、付属のワッシャーとナットで取り付けます。  
+> ロータリーエンコーダの端子が基板の穴に入るように調整し、付属のワッシャーとナットで取り付けます。 （ピンセットがあると楽です）  
 > 強度は低下しますが端子と接していれば穴に入っている必要はありません。  
 > ロータリーエンコーダの上面に固定突起がある場合はケース側の凹みに合わせてください。
 
