@@ -30,7 +30,7 @@
 
 ## キーアサイン設定方法
 1. デバイスをPC(Windows、Mac、Linux)と接続します。（タブレット・スマートフォンでは設定できません）
-1. [設定サイト](https://favorscreation.github.io/kb-setup-v2/)にアクセスします。
+1. [設定サイト](https://favorscreation.github.io/kb-setup-v2/)にChrome・Edge・Operaからアクセスします。
 1. CONNECTボタンを押し、デバイスを選択して接続します。
 1. 画面上のキーボードを押してキーアサインを設定します。(本体のキーを押すことでも割り当てするレイヤー・キーを指定することができます)
 1. WRITEボタンを押し、書き込みます。
