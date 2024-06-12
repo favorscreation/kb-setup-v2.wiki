@@ -16,9 +16,15 @@
 - ボトムプレート
 - ケース
 
-**部品の購入先**
+**部品の購入先の例**
 * Amazon
 * AliExpress
 
-**基板・ケースの発注先**
-* JLCPCB
+**基板・ケースの発注先の例**
+* [JLCPCB](https://jlcpcb.jp/)
+* [PCBWay](https://www.pcbway.jp/)
+* [ELECROW](https://www.elecrow.com/)
+
+**基板・ケース・ファームウェアデータ**
+[DIYデータ](https://github.com/favorscreation/kb-setup-v2/releases/tag/diy)
+
