@@ -62,7 +62,7 @@
 > * Blankを割り当てることで未割り当てにすることができます。
 
 ## ノブの回転方向の設定方法について
-ノブの回転方向を設定できます。
+ノブの回転方向を変更できます。  
 [ノブの回転方向の設定](https://github.com/favorscreation/kb-setup-v2/wiki/Encoder-Direction-of-rotation)
 
 ## オフライン設定ツール
@@ -70,6 +70,9 @@
 こちらからダウンロードしてご利用ください。使用方法はオンライン版と同様です。  
 [オフライン設定ツール](https://github.com/favorscreation/kb-setup-v2/releases/tag/v1)
 
+## ファームウェアの再書き込み
+何らかの問題でファームウェアが破損した場合は下記リンクの手順で再書き込みすることができます。  
+[ファームウェアの書き込み](https://github.com/favorscreation/kb-setup-v2/wiki/Writing-firmware)
 
 ## 注意事項
 * キーアサインの設定には対応ブラウザ（Edge、Chrome、Opera）がインストールされたPCが必要です。タブレットやスマートフォンでは設定できませんのでご注意ください。
