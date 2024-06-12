@@ -30,6 +30,7 @@
 > - スペーサー*4
 > - M2ネジ*4
 > - キースイッチ*6（種類は在庫により変わります）
+> - キーキャップ*6
 
 ### 2. LEDテープのはんだ付け
 <img src="https://raw.githubusercontent.com/favorscreation/kb-setup-v2/main/wiki/images/IMG_6232.jpg" width="50%" />
