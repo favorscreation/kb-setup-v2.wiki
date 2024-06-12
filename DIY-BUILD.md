@@ -26,5 +26,5 @@
 * [ELECROW](https://www.elecrow.com/)
 
 **基板・ケース・ファームウェアデータ**  
-[DIYデータ](https://github.com/favorscreation/kb-setup-v2/releases/tag/diy)
+* [DIYデータ](https://github.com/favorscreation/kb-setup-v2/releases/tag/diy)
 
